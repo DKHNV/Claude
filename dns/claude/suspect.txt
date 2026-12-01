@@ -1,2 +1,1 @@
-prod-rudolph.he.anthropic.com
 stt-nova3.titanium.api.anthropic.com

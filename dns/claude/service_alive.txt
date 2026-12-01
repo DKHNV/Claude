@@ -106,7 +106,6 @@ preview.claude.ai
 preview.claude.com
 privacy.anthropic.com
 privacy.claude.com
-prod-rudolph.he.anthropic.com
 programs-staging.claude.com
 programs.claude.com
 pubmed.mcp.claude.com
@@ -140,6 +139,7 @@ url9493.alerts.anthropic.com
 website.anthropic.com
 website.claude.com
 websitemain.claude.com
+www-cdn-no-origin.anthropic.com
 www-cdn.anthropic.com
 www.anthropic.com
 www.claude.ai
