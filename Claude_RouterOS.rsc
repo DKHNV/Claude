@@ -1,12 +1,12 @@
 /ip firewall address-list
 
-add list=claude address=3.21.153.0/24 comment=claude
+add list=claude address=3.18.41.0/24 comment=claude
 add list=claude address=3.128.13.0/24 comment=claude
+add list=claude address=3.132.8.0/24 comment=claude
 add list=claude address=3.133.230.0/24 comment=claude
 add list=claude address=3.134.232.0/24 comment=claude
 add list=claude address=3.137.118.0/24 comment=claude
 add list=claude address=3.138.148.0/24 comment=claude
-add list=claude address=3.151.85.0/24 comment=claude
 add list=claude address=8.232.130.0/24 comment=claude
 add list=claude address=8.233.9.0/24 comment=claude
 add list=claude address=8.233.48.0/24 comment=claude
