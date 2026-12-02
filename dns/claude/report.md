@@ -1,6 +1,6 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-01T06:10:23Z`
+Generated: `2026-12-02T07:18:09Z`
 
 ## DNS lifecycle
 
@@ -19,8 +19,8 @@ Generated: `2026-12-01T06:10:23Z`
 |---|---:|
 | Alive | 147 |
 | Unknown | 0 |
-| Suspect | 2 |
-| Dead | 4 |
+| Suspect | 0 |
+| Dead | 6 |
 
 ## Stability window
 
@@ -40,16 +40,16 @@ Average stability: **95.8%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 336 | TIMEOUT | 3.134.232.68, 3.151.85.3, 3.21.153.250 | 0.0 | 30 |
-| `atlantis-staging.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 336 | TIMEOUT | 18.119.249.226, 3.128.13.101, 3.133.230.181 | 0.0 | 30 |
-| `atlantis.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 336 | TIMEOUT | 18.190.194.172, 3.137.118.49, 3.138.148.190 | 0.0 | 30 |
-| `hooks.certification-staging.anthropic.com` | suspect | `2026-11-25T00:08:46Z` | 13 | TLS_ERROR | 34.149.2.31 | 0.0 | 13 |
-| `hooks.certification.anthropic.com` | suspect | `2026-11-25T00:08:46Z` | 13 | TLS_ERROR | 34.98.113.53 | 0.0 | 13 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 25 | TLS_ERROR | 136.68.147.187 | 0.0 | 25 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 337 | TIMEOUT | 3.132.8.228, 3.134.232.68, 3.18.41.173 | 0.0 | 29 |
+| `atlantis-staging.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 337 | TIMEOUT | 18.119.249.226, 3.128.13.101, 3.133.230.181 | 0.0 | 29 |
+| `atlantis.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 337 | TIMEOUT | 18.190.194.172, 3.137.118.49, 3.138.148.190 | 0.0 | 29 |
+| `hooks.certification-staging.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 14 | TLS_ERROR | 34.149.2.31 | 0.0 | 14 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 14 | TLS_ERROR | 34.98.113.53 | 0.0 | 14 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 26 | TLS_ERROR | 136.68.147.187 | 0.0 | 26 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-01T06:10:23Z`
+Discovery state updated: `2026-12-02T07:18:09Z`
 
 ## Notes
 
