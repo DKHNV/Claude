@@ -29,7 +29,9 @@ add list=claude address=35.190.119.0/24 comment=claude
 add list=claude address=35.239.79.0/24 comment=claude
 add list=claude address=35.241.17.0/24 comment=claude
 add list=claude address=35.244.250.0/24 comment=claude
+add list=claude address=64.233.161.0/24 comment=claude
 add list=claude address=104.18.26.0/23 comment=claude
+add list=claude address=104.18.33.0/24 comment=claude
 add list=claude address=104.18.35.0/24 comment=claude
 add list=claude address=104.20.25.0/24 comment=claude
 add list=claude address=104.21.43.0/24 comment=claude
@@ -49,8 +51,8 @@ add list=claude address=160.79.104.0/24 comment=claude
 add list=claude address=162.159.129.0/24 comment=claude
 add list=claude address=162.159.130.0/24 comment=claude
 add list=claude address=172.64.152.0/24 comment=claude
+add list=claude address=172.64.154.0/24 comment=claude
 add list=claude address=172.66.167.0/24 comment=claude
 add list=claude address=172.67.182.0/24 comment=claude
-add list=claude address=172.253.122.0/24 comment=claude
 add list=claude address=198.202.211.0/24 comment=claude
 add list=claude address=199.60.103.0/24 comment=claude
