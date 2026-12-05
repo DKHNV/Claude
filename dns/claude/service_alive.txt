@@ -136,6 +136,7 @@ trust.anthropic.com
 url283.sales.anthropic.com
 url6377.updates.claude.com
 url6646.mail.anthropic.com
+url7498.email.claude.com
 url8792.mail.anthropic.com
 url9493.alerts.anthropic.com
 website.anthropic.com
