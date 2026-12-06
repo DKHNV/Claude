@@ -4,25 +4,25 @@
       "anthropic.com": {
         "after": 18818503560,
         "caught_up": true,
-        "last_poll": "2026-12-05T22:29:13Z"
+        "last_poll": "2026-12-06T12:40:00Z"
       },
       "claude.ai": {
         "after": 18800498958,
         "caught_up": true,
-        "last_poll": "2026-12-05T22:29:13Z"
+        "last_poll": "2026-12-06T12:40:00Z"
       },
       "claude.com": {
         "after": 18824546663,
         "caught_up": true,
-        "last_poll": "2026-12-05T22:29:13Z"
+        "last_poll": "2026-12-06T12:40:00Z"
       },
       "claudeusercontent.com": {
         "after": 18777723978,
         "caught_up": true,
-        "last_poll": "2026-12-05T22:29:13Z"
+        "last_poll": "2026-12-06T12:40:00Z"
       }
     }
   },
-  "updated_at": "2026-12-05T22:29:13Z",
+  "updated_at": "2026-12-06T12:40:00Z",
   "version": 2
 }
