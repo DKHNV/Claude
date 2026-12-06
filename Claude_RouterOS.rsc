@@ -10,6 +10,7 @@ add list=claude address=34.50.145.0/24 comment=claude
 add list=claude address=34.54.194.0/24 comment=claude
 add list=claude address=34.95.86.0/24 comment=claude
 add list=claude address=34.98.113.0/24 comment=claude
+add list=claude address=34.102.239.0/24 comment=claude
 add list=claude address=34.107.201.0/24 comment=claude
 add list=claude address=34.110.180.0/24 comment=claude
 add list=claude address=34.111.26.0/24 comment=claude
