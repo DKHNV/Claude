@@ -4,11 +4,13 @@ console-staging.anthropic.com
 conway.claudeusercontent.com
 eu.api.anthropic.com
 evals.anthropic.com
+sandbox.staging.api.anthropic.com
 slack-channel.mcp.claude.com
 staging.claude.com
 stt-flux-a100.titanium-staging.api.anthropic.com
 stt-flux-a100.titanium.api.anthropic.com
 stt-flux-multi-a100.titanium-staging.api.anthropic.com
+stt-flux-multi-chs2.titanium.api.anthropic.com
 stt-flux.titanium-staging.api.anthropic.com
 stt-flux.titanium.api.anthropic.com
 stt-nova3.titanium-staging.api.anthropic.com
