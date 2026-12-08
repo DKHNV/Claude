@@ -7,6 +7,8 @@ admin.claude.com
 alignment.anthropic.com
 anthropic.com
 api-backend-frontend.n.anthropic.com
+api-canary-2.anthropic.com
+api-canary.anthropic.com
 api-release-candidate-2.anthropic.com
 api-staging.anthropic.com
 api.anthropic.com
@@ -25,6 +27,8 @@ billing.anthropic.com
 brand.anthropic.com
 bridge.claudeusercontent.com
 cadence.claude.ai
+captcha.claudeusercontent.com
+captcha.staging.claudeusercontent.com
 certification-staging.anthropic.com
 certification.anthropic.com
 ci-keyset.anthropic.com
@@ -71,9 +75,12 @@ hooks.certification-staging.anthropic.com
 hooks.certification.anthropic.com
 identity.anthropic.com
 ilinks.anthropic.com
+inside.anthropic.com
 institute-embargo.anthropic.com
 institute-preview.anthropic.com
 institute.anthropic.com
+internal.api-canary-2.anthropic.com
+internal.api-canary.anthropic.com
 internal.api.anthropic.com
 investor.anthropic.com
 ipo.anthropic.com
@@ -84,6 +91,8 @@ lifecycle-assets.claude.com
 links.anthropic.com
 links.email.claude.com
 maple.relay.anthropic.com
+maps.claudeusercontent.com
+maps.staging.claudeusercontent.com
 mcp-proxy-staging.anthropic.com
 mcp-proxy.anthropic.com
 media.platform.claude.com
@@ -135,10 +144,11 @@ status.claude.com
 stripe-link.mcp.claude.com
 support.anthropic.com
 support.claude.com
+support.claudeusercontent.com
+support.staging.claudeusercontent.com
 tai.anthropic.com
 test-1.api-staging.anthropic.com
 test-2.api-staging.anthropic.com
-test-3.api-staging.anthropic.com
 tidewater.claude.ai
 tidewater.preview.claude.ai
 trust.anthropic.com
