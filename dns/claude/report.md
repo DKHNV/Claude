@@ -1,23 +1,23 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-08T04:39:01Z`
+Generated: `2026-12-08T21:35:41Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
-| Active | 168 |
-| Pending | 0 |
-| Suspect | 4 |
+| Active | 170 |
+| Pending | 2 |
+| Suspect | 2 |
 | Quarantine | 32 |
 | Excluded | 0 |
-| Expired | 18 |
+| Expired | 19 |
 
 ## HTTPS/TLS observation
 
 | State | Hosts |
 |---|---:|
-| Alive | 164 |
+| Alive | 166 |
 | Unknown | 0 |
 | Suspect | 0 |
 | Dead | 6 |
@@ -26,8 +26,8 @@ Generated: `2026-12-08T04:39:01Z`
 
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
-Measured hosts: **170**
-Average stability: **96.4%**
+Measured hosts: **172**
+Average stability: **96.5%**
 
 ## Current HTTPS/TLS failures
 
@@ -40,14 +40,14 @@ Average stability: **96.4%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 347 | TIMEOUT | 13.184.209.166, 3.132.8.228, 3.18.41.173 | 0.0 | 25 |
-| `hooks.certification-staging.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 24 | TLS_ERROR | 34.149.2.31 | 0.0 | 24 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 24 | TLS_ERROR | 34.98.113.53 | 0.0 | 24 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 36 | TLS_ERROR | 136.68.147.187 | 0.0 | 25 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 348 | TIMEOUT | 13.184.209.166, 3.132.8.228, 3.18.41.173 | 0.0 | 25 |
+| `hooks.certification-staging.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 25 | TLS_ERROR | 34.149.2.31 | 0.0 | 25 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 25 | TLS_ERROR | 34.98.113.53 | 0.0 | 25 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 37 | TLS_ERROR | 136.68.147.187 | 0.0 | 25 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-08T04:39:01Z`
+Discovery state updated: `2026-12-08T21:35:41Z`
 
 ## Notes
 

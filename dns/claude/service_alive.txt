@@ -92,6 +92,7 @@ mcp-proxy-staging.anthropic.com
 mcp-proxy.anthropic.com
 media.platform.claude.com
 metrics.anthropic.com
+mgdb.mcp.claude.com
 microsoft365.mcp.claude.com
 milfam.mcp.claude.com
 mint.identity.anthropic.com
@@ -143,6 +144,7 @@ support.staging.claudeusercontent.com
 tai.anthropic.com
 test-1.api-staging.anthropic.com
 test-2.api-staging.anthropic.com
+test-3.api-staging.anthropic.com
 tidewater.claude.ai
 tidewater.preview.claude.ai
 trust.anthropic.com
