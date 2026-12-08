@@ -2,9 +2,9 @@
 
 add list=claude address=3.18.41.0/24 comment=claude
 add list=claude address=3.132.8.0/24 comment=claude
-add list=claude address=3.134.232.0/24 comment=claude
 add list=claude address=8.232.130.0/24 comment=claude
 add list=claude address=8.233.48.0/24 comment=claude
+add list=claude address=13.184.209.0/24 comment=claude
 add list=claude address=34.36.57.0/24 comment=claude
 add list=claude address=34.50.145.0/24 comment=claude
 add list=claude address=34.54.194.0/24 comment=claude
