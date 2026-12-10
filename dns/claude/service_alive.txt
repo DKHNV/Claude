@@ -70,6 +70,7 @@ habanero.claude.com
 hcls.mcp.claude.com
 identity.anthropic.com
 ilinks.anthropic.com
+inbox.claude.com
 inside.anthropic.com
 institute-embargo.anthropic.com
 institute-preview.anthropic.com
