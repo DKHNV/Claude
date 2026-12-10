@@ -1,2 +1,0 @@
-atlantis-staging.c.anthropic.com
-atlantis.c.anthropic.com

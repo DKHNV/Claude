@@ -12,6 +12,7 @@ api-canary.anthropic.com
 api-release-candidate-2.anthropic.com
 api-staging.anthropic.com
 api.anthropic.com
+asset-proxy-worker.anthropic.com
 assets-proxy.anthropic.com
 assets-staging.claude.com
 assets.anthropic.com
@@ -145,7 +146,6 @@ support.staging.claudeusercontent.com
 tai.anthropic.com
 test-1.api-staging.anthropic.com
 test-2.api-staging.anthropic.com
-test-3.api-staging.anthropic.com
 tidewater.claude.ai
 tidewater.preview.claude.ai
 trust.anthropic.com

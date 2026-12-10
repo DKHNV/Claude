@@ -1,5 +1,7 @@
 api-release-candidate.anthropic.com
 api.console.anthropic.com
+atlantis-staging.c.anthropic.com
+atlantis.c.anthropic.com
 notebook.anthropic.com
 p-a.api-staging.anthropic.com
 prod-rudolph.he.anthropic.com
@@ -30,3 +32,4 @@ stt-nova3-s8.titanium-staging.api.anthropic.com
 stt-nova3-s8.titanium.api.anthropic.com
 stt-nova3.titanium.api.anthropic.com
 stt.titanium-staging.api.anthropic.com
+test-3.api-staging.anthropic.com

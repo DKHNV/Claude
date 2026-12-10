@@ -2,27 +2,27 @@
   "sources": {
     "certspotter": {
       "anthropic.com": {
-        "after": 18919839069,
+        "after": 18937484569,
         "caught_up": true,
-        "last_poll": "2026-12-10T00:23:10Z"
+        "last_poll": "2026-12-10T18:57:58Z"
       },
       "claude.ai": {
         "after": 18891580772,
         "caught_up": true,
-        "last_poll": "2026-12-10T00:23:10Z"
+        "last_poll": "2026-12-10T18:57:58Z"
       },
       "claude.com": {
-        "after": 18922740863,
+        "after": 18933155883,
         "caught_up": true,
-        "last_poll": "2026-12-10T00:23:10Z"
+        "last_poll": "2026-12-10T18:57:58Z"
       },
       "claudeusercontent.com": {
         "after": 18878241557,
         "caught_up": true,
-        "last_poll": "2026-12-10T00:23:10Z"
+        "last_poll": "2026-12-10T18:57:58Z"
       }
     }
   },
-  "updated_at": "2026-12-10T00:23:10Z",
+  "updated_at": "2026-12-10T18:57:58Z",
   "version": 2
 }
