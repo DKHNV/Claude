@@ -37,6 +37,7 @@ claudeusercontent.com
 code.claude.com
 communityportal.claude.com
 config.claude.com
+conjectures.claude.com
 console.anthropic.com
 console.claude.com
 containers.pkg.claude.com
@@ -146,6 +147,7 @@ support.staging.claudeusercontent.com
 tai.anthropic.com
 test-1.api-staging.anthropic.com
 test-2.api-staging.anthropic.com
+test-3.api-staging.anthropic.com
 tidewater.claude.ai
 tidewater.preview.claude.ai
 trust.anthropic.com
