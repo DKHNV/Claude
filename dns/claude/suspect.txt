@@ -1,0 +1,2 @@
+eu.api-canary.anthropic.com
+t0.api-canary-2.anthropic.com

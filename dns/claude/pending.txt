@@ -1,5 +1,4 @@
-eu.api-canary.anthropic.com
-t0.api-canary-2.anthropic.com
+eu.api.anthropic.com
 t1.api-canary-2.anthropic.com
 t2.api-canary-2.anthropic.com
 t3.api-canary-2.anthropic.com
