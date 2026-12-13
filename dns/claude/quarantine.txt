@@ -1,4 +1,3 @@
-api-release-candidate.anthropic.com
 api.console.anthropic.com
 atlantis-staging.c.anthropic.com
 atlantis.c.anthropic.com
