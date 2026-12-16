@@ -1,26 +1,26 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-15T07:06:27Z`
+Generated: `2026-12-16T04:33:10Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
-| Active | 173 |
-| Pending | 2 |
-| Suspect | 7 |
-| Quarantine | 32 |
+| Active | 172 |
+| Pending | 0 |
+| Suspect | 8 |
+| Quarantine | 33 |
 | Excluded | 0 |
-| Expired | 20 |
+| Expired | 21 |
 
 ## HTTPS/TLS observation
 
 | State | Hosts |
 |---|---:|
-| Alive | 169 |
-| Unknown | 1 |
-| Suspect | 0 |
-| Dead | 4 |
+| Alive | 170 |
+| Unknown | 0 |
+| Suspect | 1 |
+| Dead | 3 |
 
 ## Stability window
 
@@ -33,22 +33,22 @@ Average stability: **97.1%**
 
 | Type | Hosts |
 |---|---:|
-| TIMEOUT | 2 |
-| TLS_ERROR | 3 |
+| TIMEOUT | 3 |
+| TLS_ERROR | 2 |
 
 ### Failure details
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 357 | TIMEOUT | 13.184.209.166, 13.58.45.126, 3.18.247.239 | 0.0 | 21 |
-| `hooks.certification-staging.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 34 | TLS_ERROR | 34.149.2.31 | 0.0 | 21 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 34 | TLS_ERROR | 34.98.113.53 | 0.0 | 21 |
-| `n-staging.claude.com` | unknown | `2026-12-12T07:52:42Z` | 5 | TIMEOUT | 34.162.69.165 | 0.0 | 5 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 46 | TLS_ERROR | 136.68.147.187 | 0.0 | 21 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 358 | TIMEOUT | 13.58.45.126, 18.190.140.245, 3.18.247.239 | 0.0 | 22 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 35 | TLS_ERROR | 34.98.113.53 | 0.0 | 22 |
+| `metrics.anthropic.com` | alive | `2026-12-16T04:33:10Z` | 1 | TIMEOUT | 136.113.71.169, 34.123.83.248, 35.239.79.203 | 95.5 | 22 |
+| `n-staging.claude.com` | suspect | `2026-12-12T07:52:42Z` | 6 | TIMEOUT | 34.162.69.165 | 0.0 | 6 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 47 | TLS_ERROR | 136.68.147.187 | 0.0 | 22 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-15T07:06:27Z`
+Discovery state updated: `2026-12-16T04:33:10Z`
 
 ## Notes
 

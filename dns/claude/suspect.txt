@@ -1,6 +1,7 @@
-eu.api-canary.anthropic.com
+assets-proxy-b.anthropic.com
+auth-admin.fedramp.claude.com
+eu.api.anthropic.com
 preview.claude.com
-t0.api-canary-2.anthropic.com
 t1.api-canary-2.anthropic.com
 t2.api-canary-2.anthropic.com
 t3.api-canary-2.anthropic.com

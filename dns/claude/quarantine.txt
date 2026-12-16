@@ -1,11 +1,11 @@
 api.console.anthropic.com
 atlantis-staging.c.anthropic.com
 atlantis.c.anthropic.com
+eu.api-canary.anthropic.com
 notebook.anthropic.com
 p-a.api-staging.anthropic.com
 prod-rudolph.he.anthropic.com
 sandbox-chs2.staging.api.anthropic.com
-sandbox.api.anthropic.com
 slackbot.anthropic.com
 stt-flux-multi-a100.titanium.api.anthropic.com
 stt-flux-multi.titanium-staging.api.anthropic.com
@@ -30,3 +30,4 @@ stt-nova3-s8.titanium-staging.api.anthropic.com
 stt-nova3-s8.titanium.api.anthropic.com
 stt-nova3.titanium.api.anthropic.com
 stt.titanium-staging.api.anthropic.com
+t0.api-canary-2.anthropic.com

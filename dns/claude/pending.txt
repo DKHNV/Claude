@@ -1,2 +1,0 @@
-assets-proxy-b.anthropic.com
-eu.api.anthropic.com
