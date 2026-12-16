@@ -31,3 +31,4 @@ stt-nova3-s8.titanium.api.anthropic.com
 stt-nova3.titanium.api.anthropic.com
 stt.titanium-staging.api.anthropic.com
 t0.api-canary-2.anthropic.com
+test-3.api-staging.anthropic.com
