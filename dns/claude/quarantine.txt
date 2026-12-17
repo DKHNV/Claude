@@ -4,6 +4,7 @@ atlantis.c.anthropic.com
 eu.api-canary.anthropic.com
 notebook.anthropic.com
 p-a.api-staging.anthropic.com
+preview.claude.com
 prod-rudolph.he.anthropic.com
 sandbox-chs2.staging.api.anthropic.com
 slackbot.anthropic.com
@@ -18,7 +19,6 @@ stt-nova3-s2.titanium-staging.api.anthropic.com
 stt-nova3-s2.titanium.api.anthropic.com
 stt-nova3-s3.titanium-staging.api.anthropic.com
 stt-nova3-s3.titanium.api.anthropic.com
-stt-nova3-s4.titanium-staging.api.anthropic.com
 stt-nova3-s4.titanium.api.anthropic.com
 stt-nova3-s5.titanium-staging.api.anthropic.com
 stt-nova3-s5.titanium.api.anthropic.com
@@ -27,8 +27,10 @@ stt-nova3-s6.titanium.api.anthropic.com
 stt-nova3-s7.titanium-staging.api.anthropic.com
 stt-nova3-s7.titanium.api.anthropic.com
 stt-nova3-s8.titanium-staging.api.anthropic.com
-stt-nova3-s8.titanium.api.anthropic.com
 stt-nova3.titanium.api.anthropic.com
 stt.titanium-staging.api.anthropic.com
 t0.api-canary-2.anthropic.com
-test-3.api-staging.anthropic.com
+t1.api-canary-2.anthropic.com
+t2.api-canary-2.anthropic.com
+t3.api-canary-2.anthropic.com
+t4.api-canary-2.anthropic.com
