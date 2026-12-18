@@ -1,3 +1,4 @@
+asset-proxy-worker.anthropic.com
 assets-proxy-b.anthropic.com
 auth-admin.fedramp.claude.com
 eu.api.anthropic.com

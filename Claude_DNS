@@ -12,6 +12,7 @@ api-canary.anthropic.com
 api-release-candidate-2.anthropic.com
 api-staging.anthropic.com
 api.anthropic.com
+asset-proxy-v2-staging.anthropic.com
 asset-proxy-worker.anthropic.com
 assets-proxy.anthropic.com
 assets-staging.claude.com
