@@ -2,7 +2,6 @@ api.console.anthropic.com
 atlantis-staging.c.anthropic.com
 atlantis.c.anthropic.com
 eu.api-canary.anthropic.com
-notebook.anthropic.com
 p-a.api-staging.anthropic.com
 preview.claude.com
 prod-rudolph.he.anthropic.com
