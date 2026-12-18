@@ -13,6 +13,7 @@ api-release-candidate-2.anthropic.com
 api-staging.anthropic.com
 api.anthropic.com
 asset-proxy-v2-staging.anthropic.com
+asset-proxy-v2.anthropic.com
 asset-proxy-worker.anthropic.com
 assets-proxy.anthropic.com
 assets-staging.claude.com
@@ -46,6 +47,7 @@ containers.pkg.claude.com
 content-cdn-staging.claude.com
 content-cdn.claude.com
 conway.staging.claudeusercontent.com
+dcsubmittals.anthropic.com
 docs.anthropic.com
 docs.claude.com
 downloads.claude.ai
