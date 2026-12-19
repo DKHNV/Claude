@@ -29,3 +29,4 @@ t1.api-canary-2.anthropic.com
 t2.api-canary-2.anthropic.com
 t3.api-canary-2.anthropic.com
 t4.api-canary-2.anthropic.com
+test-3.api-staging.anthropic.com
