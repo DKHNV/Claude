@@ -21,7 +21,6 @@ assets.anthropic.com
 assets.claude.ai
 assets.claude.com
 atlantis-sandbox.c.anthropic.com
-auth-admin.fedramp.claude.com
 auth.claude.com
 auth.fedramp.claude.com
 billing.anthropic.com
@@ -61,6 +60,7 @@ economic-research.anthropic.com
 ehr.mcp.claude.com
 elm.relay.anthropic.com
 email.gh-mail.anthropic.com
+email.research.anthropic.com
 eu.api-staging.anthropic.com
 eu.api-staging.claude.com
 eu.api.claude.com
@@ -85,6 +85,7 @@ inside.anthropic.com
 institute-embargo.anthropic.com
 institute-preview.anthropic.com
 institute.anthropic.com
+institute.mcp.claude.com
 internal.api-canary-2.anthropic.com
 internal.api-canary.anthropic.com
 internal.api.anthropic.com
