@@ -1,10 +1,10 @@
 /ip firewall address-list
 
-add list=claude address=3.18.247.0/24 comment=claude
+add list=claude address=3.12.211.0/24 comment=claude
+add list=claude address=3.132.231.0/24 comment=claude
 add list=claude address=8.232.130.0/24 comment=claude
 add list=claude address=8.233.48.0/24 comment=claude
-add list=claude address=13.58.45.0/24 comment=claude
-add list=claude address=13.184.209.0/24 comment=claude
+add list=claude address=18.190.140.0/24 comment=claude
 add list=claude address=34.36.57.0/24 comment=claude
 add list=claude address=34.50.145.0/24 comment=claude
 add list=claude address=34.54.194.0/24 comment=claude
@@ -31,7 +31,7 @@ add list=claude address=35.190.119.0/24 comment=claude
 add list=claude address=35.239.79.0/24 comment=claude
 add list=claude address=35.241.17.0/24 comment=claude
 add list=claude address=35.244.250.0/24 comment=claude
-add list=claude address=64.233.161.0/24 comment=claude
+add list=claude address=64.233.164.0/23 comment=claude
 add list=claude address=104.18.26.0/23 comment=claude
 add list=claude address=104.18.33.0/24 comment=claude
 add list=claude address=104.18.35.0/24 comment=claude
@@ -43,6 +43,7 @@ add list=claude address=136.68.118.0/24 comment=claude
 add list=claude address=136.68.147.0/24 comment=claude
 add list=claude address=136.69.68.0/24 comment=claude
 add list=claude address=136.69.73.0/24 comment=claude
+add list=claude address=136.79.159.0/24 comment=claude
 add list=claude address=136.81.7.0/24 comment=claude
 add list=claude address=136.81.133.0/24 comment=claude
 add list=claude address=136.82.91.0/24 comment=claude
