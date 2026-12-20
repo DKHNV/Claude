@@ -1,2 +1,1 @@
 asset-proxy-worker.anthropic.com
-assets-proxy-b.anthropic.com

@@ -1,4 +1,5 @@
 api.console.anthropic.com
+assets-proxy-b.anthropic.com
 atlantis-staging.c.anthropic.com
 atlantis.c.anthropic.com
 auth-admin.fedramp.claude.com
