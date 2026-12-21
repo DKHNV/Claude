@@ -1,17 +1,17 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-21T11:14:46Z`
+Generated: `2026-12-21T22:44:57Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
 | Active | 179 |
-| Pending | 1 |
-| Suspect | 2 |
-| Quarantine | 29 |
+| Pending | 0 |
+| Suspect | 3 |
+| Quarantine | 26 |
 | Excluded | 0 |
-| Expired | 34 |
+| Expired | 37 |
 
 ## HTTPS/TLS observation
 
@@ -34,21 +34,22 @@ Average stability: **97.0%**
 | Type | Hosts |
 |---|---:|
 | TIMEOUT | 3 |
-| TLS_ERROR | 2 |
+| TLS_ERROR | 3 |
 
 ### Failure details
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 375 | TIMEOUT | 18.190.140.245, 3.12.211.134, 3.132.231.165 | 0.0 | 30 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 52 | TLS_ERROR | 34.98.113.53 | 0.0 | 30 |
-| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 23 | TIMEOUT | 34.162.69.165 | 0.0 | 23 |
-| `n.claude.com` | suspect | `2026-12-18T01:01:34Z` | 13 | TIMEOUT | 136.79.159.102 | 0.0 | 13 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 64 | TLS_ERROR | 136.68.147.187 | 0.0 | 30 |
+| `api-backend-frontend.n.anthropic.com` | alive | `2026-12-21T22:44:57Z` | 1 | TLS_ERROR | 34.107.201.223 | 96.7 | 30 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 376 | TIMEOUT | 18.190.140.245, 3.12.211.134, 3.132.231.165 | 0.0 | 30 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 53 | TLS_ERROR | 34.98.113.53 | 0.0 | 30 |
+| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 24 | TIMEOUT | 34.162.69.165 | 0.0 | 24 |
+| `n.claude.com` | suspect | `2026-12-18T01:01:34Z` | 14 | TIMEOUT | 136.79.159.102 | 0.0 | 14 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 65 | TLS_ERROR | 136.68.147.187 | 0.0 | 30 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-21T11:14:46Z`
+Discovery state updated: `2026-12-21T22:44:57Z`
 
 ## Notes
 

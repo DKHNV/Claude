@@ -1,2 +1,3 @@
 asset-proxy-worker.anthropic.com
 dcsubmittals-test.anthropic.com
+support-b.claude.com
