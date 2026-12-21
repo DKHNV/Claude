@@ -1,2 +1,1 @@
-dcsubmittals-test.anthropic.com
 support-b.claude.com
