@@ -45,6 +45,7 @@ containers.pkg.claude.com
 content-cdn-staging.claude.com
 content-cdn.claude.com
 conway.staging.claudeusercontent.com
+dcsubmittals-test.anthropic.com
 dcsubmittals.anthropic.com
 docs.anthropic.com
 docs.claude.com
