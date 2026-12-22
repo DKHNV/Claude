@@ -14,7 +14,6 @@ api-staging.anthropic.com
 api.anthropic.com
 asset-proxy-v2-staging.anthropic.com
 asset-proxy-v2.anthropic.com
-asset-proxy-worker.anthropic.com
 assets-proxy.anthropic.com
 assets-staging.claude.com
 assets.anthropic.com
@@ -36,6 +35,7 @@ claude.ai
 claude.anthropic.com
 claude.com
 claudeusercontent.com
+click.email.claude.com
 code.claude.com
 communityportal.claude.com
 config.claude.com
@@ -110,6 +110,7 @@ microsoft365.mcp.claude.com
 milfam.mcp.claude.com
 mint.identity.anthropic.com
 mint.staging.identity.anthropic.com
+mtls.api.anthropic.com
 n-staging.claude.com
 n.claude.com
 operator.certification-staging.anthropic.com
