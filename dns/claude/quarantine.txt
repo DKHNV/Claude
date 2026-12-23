@@ -1,4 +1,3 @@
-api.console.anthropic.com
 asset-proxy-worker.anthropic.com
 assets-proxy-b.anthropic.com
 atlantis-staging.c.anthropic.com
