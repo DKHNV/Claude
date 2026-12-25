@@ -1,6 +1,6 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-25T11:08:36Z`
+Generated: `2026-12-25T20:55:10Z`
 
 ## DNS lifecycle
 
@@ -8,10 +8,10 @@ Generated: `2026-12-25T11:08:36Z`
 |---|---:|
 | Active | 179 |
 | Pending | 1 |
-| Suspect | 4 |
-| Quarantine | 24 |
+| Suspect | 3 |
+| Quarantine | 23 |
 | Excluded | 0 |
-| Expired | 39 |
+| Expired | 41 |
 
 ## HTTPS/TLS observation
 
@@ -40,16 +40,16 @@ Average stability: **97.0%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `api-backend-frontend.n.anthropic.com` | suspect | `2026-12-21T22:44:57Z` | 11 | TLS_ERROR | 34.107.201.223 | 68.6 | 35 |
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 386 | TIMEOUT | 3.139.1.246, 3.19.191.194, 3.21.132.180 | 0.0 | 35 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 63 | TLS_ERROR | 34.98.113.53 | 0.0 | 35 |
-| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 34 | TIMEOUT | 34.162.69.165 | 0.0 | 34 |
-| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 24 | TIMEOUT | 136.79.159.102 | 0.0 | 24 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 75 | TLS_ERROR | 136.68.147.187 | 0.0 | 35 |
+| `api-backend-frontend.n.anthropic.com` | suspect | `2026-12-21T22:44:57Z` | 12 | TLS_ERROR | 34.107.201.223 | 65.7 | 35 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 387 | TIMEOUT | 3.139.1.246, 3.19.191.194, 3.21.132.180 | 0.0 | 35 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 64 | TLS_ERROR | 34.98.113.53 | 0.0 | 35 |
+| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 35 | TIMEOUT | 34.162.69.165 | 0.0 | 35 |
+| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 25 | TIMEOUT | 136.79.159.102 | 0.0 | 25 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 76 | TLS_ERROR | 136.68.147.187 | 0.0 | 35 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-25T11:08:36Z`
+Discovery state updated: `2026-12-25T20:55:10Z`
 
 ## Notes
 

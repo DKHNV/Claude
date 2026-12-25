@@ -1,4 +1,3 @@
-support-b.claude.com
 test-1.api-staging.anthropic.com
 test-2.api-staging.anthropic.com
 www.test-2.api-staging.anthropic.com
