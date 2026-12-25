@@ -1,6 +1,6 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-24T20:53:37Z`
+Generated: `2026-12-25T01:54:33Z`
 
 ## DNS lifecycle
 
@@ -17,10 +17,10 @@ Generated: `2026-12-24T20:53:37Z`
 
 | State | Hosts |
 |---|---:|
-| Alive | 177 |
+| Alive | 176 |
 | Unknown | 0 |
 | Suspect | 1 |
-| Dead | 4 |
+| Dead | 5 |
 
 ## Stability window
 
@@ -40,16 +40,16 @@ Average stability: **97.0%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `api-backend-frontend.n.anthropic.com` | alive | `2026-12-21T22:44:57Z` | 9 | TLS_ERROR | 34.107.201.223 | 72.7 | 33 |
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 384 | TIMEOUT | 3.12.211.134, 3.19.191.194, 3.21.132.180 | 0.0 | 33 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 61 | TLS_ERROR | 34.98.113.53 | 0.0 | 33 |
-| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 32 | TIMEOUT | 34.162.69.165 | 0.0 | 32 |
-| `n.claude.com` | suspect | `2026-12-18T01:01:34Z` | 22 | TIMEOUT | 136.79.159.102 | 0.0 | 22 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 73 | TLS_ERROR | 136.68.147.187 | 0.0 | 33 |
+| `api-backend-frontend.n.anthropic.com` | suspect | `2026-12-21T22:44:57Z` | 10 | TLS_ERROR | 34.107.201.223 | 70.6 | 34 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 385 | TIMEOUT | 3.139.1.246, 3.19.191.194, 3.21.132.180 | 0.0 | 34 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 62 | TLS_ERROR | 34.98.113.53 | 0.0 | 34 |
+| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 33 | TIMEOUT | 34.162.69.165 | 0.0 | 33 |
+| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 23 | TIMEOUT | 136.79.159.102 | 0.0 | 23 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 74 | TLS_ERROR | 136.68.147.187 | 0.0 | 34 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-24T20:53:37Z`
+Discovery state updated: `2026-12-25T01:54:33Z`
 
 ## Notes
 

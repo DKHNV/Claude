@@ -6,7 +6,6 @@ academy.claude.com
 admin.claude.com
 alignment.anthropic.com
 anthropic.com
-api-backend-frontend.n.anthropic.com
 api-canary-2.anthropic.com
 api-canary.anthropic.com
 api-release-candidate-2.anthropic.com

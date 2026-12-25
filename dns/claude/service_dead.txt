@@ -1,4 +1,5 @@
 atlantis-sandbox.c.anthropic.com
 hooks.certification.anthropic.com
 n-staging.claude.com
+n.claude.com
 operator.certification.anthropic.com
