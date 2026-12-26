@@ -304,19 +304,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 405,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "a-api.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -624,19 +632,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "34.36.57.103",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "a-cdn.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.36.57.103"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1265,19 +1281,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "a.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1585,19 +1609,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "a.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1905,19 +1937,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "academy.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2225,19 +2265,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "admin.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2545,19 +2593,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "alignment.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2865,19 +2921,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2890,9 +2954,9 @@
           "status": "TLS_ERROR"
         }
       ],
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "ever_alive": true,
-      "failure_observations": 14,
+      "failure_observations": 15,
       "failure_since": "2026-12-21T22:44:57Z",
       "first_seen": "2026-08-20T17:28:27Z",
       "history": [
@@ -3183,15 +3247,23 @@
             "TLS_ERROR"
           ],
           "type": "TLS_ERROR"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_ERROR"
+          ],
+          "type": "TLS_ERROR"
         }
       ],
-      "history_failures": 14,
-      "history_samples": 36,
+      "history_failures": 15,
+      "history_samples": 37,
       "history_successes": 22,
       "hostname": "api-backend-frontend.n.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
-        "at": "2026-12-26T10:39:23Z",
+        "at": "2026-12-26T19:44:51Z",
         "attempts": [
           {
             "detail": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)",
@@ -3210,7 +3282,7 @@
       ],
       "last_result": "FAILURE",
       "last_success": "2026-12-21T11:14:46Z",
-      "stability_score": 61.1,
+      "stability_score": 59.5,
       "status": "suspect"
     },
     "api-canary-2.anthropic.com": {
@@ -3517,20 +3589,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "153.61.224.16",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "api-canary-2.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "153.61.224.16",
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3838,20 +3918,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "api-canary.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10",
         "160.79.104.11"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4159,19 +4247,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 401,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "api-release-candidate-2.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4479,19 +4575,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "api-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4799,19 +4903,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "api.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5039,19 +5151,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 26,
-      "history_successes": 26,
+      "history_samples": 27,
+      "history_successes": 27,
       "hostname": "asset-proxy-v2-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5271,19 +5391,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "asset-proxy-v2.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5760,19 +5888,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "assets-proxy.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6080,19 +6216,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "assets-staging.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6400,19 +6544,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "assets.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6720,19 +6872,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "34.120.108.227",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "assets.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.120.108.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7040,19 +7200,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "assets.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7077,9 +7245,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 389,
+      "consecutive_failures": 390,
       "ever_alive": false,
-      "failure_observations": 389,
+      "failure_observations": 390,
       "failure_since": "2026-08-20T17:28:27Z",
       "first_seen": "2026-08-20T17:28:27Z",
       "history": [
@@ -7370,15 +7538,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 36,
-      "history_samples": 36,
+      "history_failures": 37,
+      "history_samples": 37,
       "history_successes": 0,
       "hostname": "atlantis-sandbox.c.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
-        "at": "2026-12-26T10:39:23Z",
+        "at": "2026-12-26T19:44:51Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -8305,19 +8481,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "auth.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8625,19 +8809,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "auth.fedramp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -8945,20 +9137,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 204,
+          "ip": "104.18.35.156",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "billing.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.35.156",
         "172.64.152.100"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9266,19 +9466,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 405,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "brand.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9586,19 +9794,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 426,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "bridge.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -9906,19 +10122,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "34.160.201.41",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "cadence.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.160.201.41"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -10226,19 +10450,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "captcha.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -10546,19 +10778,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "captcha.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -10866,19 +11106,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "34.160.44.179",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "certification-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.160.44.179"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -11186,19 +11434,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "34.160.10.191",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "certification.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.160.10.191"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -11506,19 +11762,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "136.81.7.57",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "ci-keyset.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "136.81.7.57"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -11826,19 +12090,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12146,19 +12418,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "claude.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12466,19 +12746,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12786,19 +13074,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -12922,19 +13218,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 522,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 13,
-      "history_successes": 13,
+      "history_samples": 14,
+      "history_successes": 14,
       "hostname": "click.email.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -13242,19 +13546,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "code.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -13562,20 +13874,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "199.60.103.2",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "communityportal.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "199.60.103.2",
         "199.60.103.254"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -13883,19 +14203,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "config.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -14203,19 +14531,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "conjectures.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -14523,19 +14859,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "console.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -14843,19 +15187,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "console.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -15163,19 +15515,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "containers.pkg.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -15483,19 +15843,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "content-cdn-staging.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -15803,19 +16171,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "content-cdn.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -16367,19 +16743,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "conway.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -16495,19 +16879,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 12,
-      "history_successes": 12,
+      "history_samples": 13,
+      "history_successes": 13,
       "hostname": "dcsubmittals-test.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -16727,19 +17119,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "dcsubmittals.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -17047,19 +17447,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "docs.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -17367,19 +17775,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "docs.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -17687,19 +18103,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "35.190.46.17",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "downloads.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "35.190.46.17"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -18007,19 +18431,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "35.190.46.17",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "downloads.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "35.190.46.17"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -18327,19 +18759,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "35.190.119.221",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "downloads.preview.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "35.190.119.221"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -18647,19 +19087,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "35.190.119.221",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "downloads.preview.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "35.190.119.221"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -18967,19 +19415,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "eap-academy.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -19287,19 +19743,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "earlyaccess.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -19607,19 +20071,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "econ-index.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -19927,19 +20399,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "34.111.105.183",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "economic-research.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.111.105.183"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -20247,19 +20727,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "ehr.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -20567,19 +21055,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "elm.relay.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -20887,20 +21383,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "34.102.239.211",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "email.gh-mail.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.102.239.211",
         "34.110.180.34"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -20909,7 +21413,7 @@
         {
           "cipher": "TLS_AES_128_GCM_SHA256",
           "http_status": 404,
-          "ip": "34.110.180.34",
+          "ip": "34.102.239.211",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -21104,19 +21608,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "34.102.239.211",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 23,
-      "history_successes": 23,
+      "history_samples": 24,
+      "history_successes": 24,
       "hostname": "email.research.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
+        "34.102.239.211",
         "34.110.180.34"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -21424,13 +21937,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "141.101.90.96",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "eu.api-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "141.101.90.96",
@@ -21438,7 +21959,7 @@
         "141.101.90.98"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -21746,13 +22267,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "141.101.90.96",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "eu.api-staging.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "141.101.90.96",
@@ -21760,7 +22289,7 @@
         "141.101.90.98"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22068,13 +22597,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "141.101.90.96",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "eu.api.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "141.101.90.96",
@@ -22082,7 +22619,7 @@
         "141.101.90.98"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22390,13 +22927,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "141.101.90.96",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "eu.platform.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "141.101.90.96",
@@ -22404,7 +22949,7 @@
         "141.101.90.98"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22712,19 +23257,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 405,
+          "ip": "34.95.86.89",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "events.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.95.86.89"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -22996,19 +23549,26 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "TLS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "ip": "35.244.250.246",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "TLS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "events.certification-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "35.244.250.246"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -23280,19 +23840,26 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "TLS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "ip": "136.69.68.222",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "TLS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "events.certification.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "136.69.68.222"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -23600,19 +24167,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "fedramp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -23920,19 +24495,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "34.160.232.196",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "feedback.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.160.232.196"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -24240,19 +24823,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "frame.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -24560,19 +25151,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "frame.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -24824,19 +25423,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 30,
+      "history_successes": 30,
       "hostname": "gdrive.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -25088,19 +25695,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 29,
-      "history_successes": 29,
+      "history_samples": 30,
+      "history_successes": 30,
       "hostname": "gdrive.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -25408,19 +26023,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "habanero.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -25728,19 +26351,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "hcls.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -26048,13 +26679,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 502,
+          "ip": "34.149.2.31",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 4,
-      "history_samples": 36,
-      "history_successes": 32,
+      "history_samples": 37,
+      "history_successes": 33,
       "hostname": "hooks.certification-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
         "at": "2026-12-15T07:06:27Z",
         "attempts": [
@@ -26074,8 +26713,8 @@
         "34.149.2.31"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
-      "stability_score": 88.9,
+      "last_success": "2026-12-26T19:44:51Z",
+      "stability_score": 89.2,
       "status": "alive"
     },
     "hooks.certification.anthropic.com": {
@@ -26087,9 +26726,9 @@
           "status": "TLS_ERROR"
         }
       ],
-      "consecutive_failures": 66,
+      "consecutive_failures": 67,
       "ever_alive": false,
-      "failure_observations": 66,
+      "failure_observations": 67,
       "failure_since": "2026-11-25T00:08:46Z",
       "first_seen": "2026-11-25T00:08:46Z",
       "history": [
@@ -26380,15 +27019,23 @@
             "TLS_ERROR"
           ],
           "type": "TLS_ERROR"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_ERROR"
+          ],
+          "type": "TLS_ERROR"
         }
       ],
-      "history_failures": 36,
-      "history_samples": 36,
+      "history_failures": 37,
+      "history_samples": 37,
       "history_successes": 0,
       "hostname": "hooks.certification.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
-        "at": "2026-12-26T10:39:23Z",
+        "at": "2026-12-26T19:44:51Z",
         "attempts": [
           {
             "detail": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)",
@@ -26714,19 +27361,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "34.111.225.245",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "identity.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.111.225.245"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -27034,19 +27689,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 303,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "ilinks.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -27354,19 +28017,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "inbox.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -27674,19 +28345,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "inside.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -27994,19 +28673,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "institute-embargo.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -28314,19 +29001,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "8.232.130.178",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "institute-preview.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "8.232.130.178"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -28634,19 +29329,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "8.232.130.178",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "institute.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "8.232.130.178"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -28850,19 +29553,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 401,
+          "ip": "34.110.231.149",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 23,
-      "history_successes": 23,
+      "history_samples": 24,
+      "history_successes": 24,
       "hostname": "institute.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.110.231.149"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -29170,19 +29881,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "internal.api-canary-2.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -29490,19 +30209,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "internal.api-canary.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -29810,19 +30537,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "internal.api.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -30130,20 +30865,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "162.159.129.11",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "investor.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.129.11",
         "162.159.130.11"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -30451,19 +31194,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "ipo.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -30771,19 +31522,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "l10n-review.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -31091,19 +31850,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "legal.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -31411,19 +32178,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "license-usage.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -31731,19 +32506,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "lifecycle-assets.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -32051,19 +32834,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 303,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "links.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -32371,19 +33162,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 303,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "links.email.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -32691,19 +33490,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "maple.relay.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -33011,19 +33818,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "maps.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -33331,19 +34146,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "maps.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -33651,19 +34474,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "mcp-proxy-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -33971,19 +34802,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "mcp-proxy.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -34291,19 +35130,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "136.81.133.27",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "media.platform.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "136.81.133.27"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -34563,19 +35410,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 30,
-      "history_successes": 30,
+      "history_samples": 31,
+      "history_successes": 31,
       "hostname": "meetings.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -34883,13 +35738,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "136.113.71.169",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 1,
-      "history_samples": 36,
-      "history_successes": 35,
+      "history_samples": 37,
+      "history_successes": 36,
       "hostname": "metrics.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
         "at": "2026-12-16T04:33:10Z",
         "attempts": [
@@ -34923,8 +35786,8 @@
         "35.239.79.203"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
-      "stability_score": 97.2,
+      "last_success": "2026-12-26T19:44:51Z",
+      "stability_score": 97.3,
       "status": "alive"
     },
     "mgdb.mcp.claude.com": {
@@ -35231,19 +36094,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "mgdb.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -35252,7 +36123,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "142.250.107.121",
+          "ip": "142.250.177.243",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -35551,21 +36422,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "142.250.177.243",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "microsoft365.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "142.250.107.121",
-        "142.250.73.115",
-        "142.250.73.147"
+        "142.250.177.243",
+        "142.250.188.179",
+        "142.251.32.19"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -35873,19 +36752,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "milfam.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -36193,19 +37080,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "34.149.146.142",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "mint.identity.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.149.146.142"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -36513,19 +37408,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "8.233.48.185",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "mint.staging.identity.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "8.233.48.185"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -36649,19 +37552,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 13,
-      "history_successes": 13,
+      "history_samples": 14,
+      "history_successes": 14,
       "hostname": "mtls.api.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -36674,9 +37585,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 37,
+      "consecutive_failures": 38,
       "ever_alive": false,
-      "failure_observations": 37,
+      "failure_observations": 38,
       "failure_since": "2026-12-12T07:52:42Z",
       "first_seen": "2026-12-12T07:52:42Z",
       "history": [
@@ -36967,15 +37878,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 36,
-      "history_samples": 36,
+      "history_failures": 37,
+      "history_samples": 37,
       "history_successes": 0,
       "hostname": "n-staging.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
-        "at": "2026-12-26T10:39:23Z",
+        "at": "2026-12-26T19:44:51Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -37006,9 +37925,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 27,
+      "consecutive_failures": 28,
       "ever_alive": false,
-      "failure_observations": 27,
+      "failure_observations": 28,
       "failure_since": "2026-12-18T01:01:34Z",
       "first_seen": "2026-12-18T01:01:34Z",
       "history": [
@@ -37227,15 +38146,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 27,
-      "history_samples": 27,
+      "history_failures": 28,
+      "history_samples": 28,
       "history_successes": 0,
       "hostname": "n.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
-        "at": "2026-12-26T10:39:23Z",
+        "at": "2026-12-26T19:44:51Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -37832,13 +38759,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "136.82.91.96",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "operator.certification-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
         "at": "2026-11-24T14:19:16Z",
         "attempts": [
@@ -37858,7 +38793,7 @@
         "136.82.91.96"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -37871,9 +38806,9 @@
           "status": "TLS_ERROR"
         }
       ],
-      "consecutive_failures": 78,
+      "consecutive_failures": 79,
       "ever_alive": false,
-      "failure_observations": 78,
+      "failure_observations": 79,
       "failure_since": "2026-11-19T22:46:35Z",
       "first_seen": "2026-11-19T22:46:35Z",
       "history": [
@@ -38164,15 +39099,23 @@
             "TLS_ERROR"
           ],
           "type": "TLS_ERROR"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_ERROR"
+          ],
+          "type": "TLS_ERROR"
         }
       ],
-      "history_failures": 36,
-      "history_samples": 36,
+      "history_failures": 37,
+      "history_samples": 37,
       "history_successes": 0,
       "hostname": "operator.certification.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
-        "at": "2026-12-26T10:39:23Z",
+        "at": "2026-12-26T19:44:51Z",
         "attempts": [
           {
             "detail": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)",
@@ -38498,19 +39441,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "35.241.17.35",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "otlp.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "35.241.17.35"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -38818,19 +39769,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "136.68.81.127",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "p-b-test.api-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "136.68.81.127"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -39138,19 +40097,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "35.190.77.109",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "p-b.api-staging.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "35.190.77.109"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -39458,19 +40425,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "153.61.224.16",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "p-b.api.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "153.61.224.16"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -39778,19 +40753,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "pages.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -40098,19 +41081,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "pages.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -40418,20 +41409,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 307,
+          "ip": "104.18.35.233",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "partner-sso.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.35.233",
         "172.64.152.23"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -40739,20 +41738,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "104.20.25.123",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "partnerhub.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "104.20.25.123",
         "172.66.167.209"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -41060,20 +42067,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "104.20.25.123",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "partnerhub.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "104.20.25.123",
         "172.66.167.209"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -41381,20 +42396,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "104.21.43.175",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "partnerportal.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "104.21.43.175",
         "172.67.182.163"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -41702,19 +42725,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "34.50.145.103",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "pivot.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.50.145.103"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -42022,19 +43053,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "pkg.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -42342,19 +43381,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "plaid.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -42662,19 +43709,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "platform.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -42982,19 +44037,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "platform.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -43302,19 +44365,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 307,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "portal.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -43622,13 +44693,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "preview.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": {
         "at": "2026-09-04T17:50:35Z",
         "attempts": [
@@ -43648,7 +44727,7 @@
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -44123,19 +45202,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "privacy.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -44443,19 +45530,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "privacy.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -44982,19 +46077,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "programs-staging.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -45302,19 +46405,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "programs.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -45622,19 +46733,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "pubmed.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -45942,19 +47061,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "red.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -46262,19 +47389,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "releases.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -46582,19 +47717,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "repl.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -46902,19 +48045,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "repl.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -47222,20 +48373,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "199.60.103.2",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "resources.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "199.60.103.2",
         "199.60.103.254"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -47543,19 +48702,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "34.54.194.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "s-cdn.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.54.194.141"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -47863,19 +49030,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "safeguards.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -48339,19 +49514,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "shop-pay.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -48896,19 +50079,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "136.68.118.212",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "sso-metadata.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "136.68.118.212"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -49216,19 +50407,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "sso.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -49536,19 +50735,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "staging.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -50182,19 +51389,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -50502,19 +51717,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 403,
+          "ip": "34.111.26.53",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "staging.identity.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "34.111.26.53"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -50822,19 +52045,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "status.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -50843,7 +52074,7 @@
         {
           "cipher": "TLS_AES_128_GCM_SHA256",
           "http_status": 200,
-          "ip": "18.161.6.116",
+          "ip": "13.225.47.102",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -51142,21 +52373,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "13.225.47.102",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "status.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "18.161.6.116",
-        "18.161.6.5",
-        "18.161.6.56"
+        "13.225.47.102",
+        "13.225.47.103",
+        "13.225.47.117"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -51464,19 +52703,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "stripe-link.mcp.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -53448,19 +54695,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "support.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -53768,19 +55023,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "support.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -54088,19 +55351,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "support.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -54408,19 +55679,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "support.staging.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -54728,19 +56007,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "tai.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -55702,19 +56989,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "136.69.73.82",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "tidewater.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "136.69.73.82"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -56022,19 +57317,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "136.69.73.82",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "tidewater.preview.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "136.69.73.82"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -56342,20 +57645,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "104.18.26.175",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "trust.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.26.175",
         "104.18.27.175"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -56663,19 +57974,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "url283.sales.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -56983,19 +58302,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "url6377.updates.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -57303,19 +58630,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "url6646.mail.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -57623,20 +58958,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "104.18.33.123",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "url7498.email.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.33.123",
         "172.64.154.133"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -57944,19 +59287,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "url8792.mail.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -58264,19 +59615,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 404,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "url9493.alerts.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -58584,19 +59943,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "198.202.211.1",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "website.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "198.202.211.1"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -58904,19 +60271,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "website.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -59224,19 +60599,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "websitemain.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -59544,19 +60927,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 522,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "www-cdn-no-origin.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -59864,19 +61255,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 302,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "www-cdn.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -60184,19 +61583,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "www.anthropic.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -60504,19 +61911,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "www.claude.ai",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -60824,19 +62239,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 301,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "www.claude.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -61144,19 +62567,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-26T19:44:51Z",
+          "http_status": 200,
+          "ip": "160.79.104.10",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 36,
-      "history_successes": 36,
+      "history_samples": 37,
+      "history_successes": 37,
       "hostname": "www.claudeusercontent.com",
-      "last_check": "2026-12-26T10:39:23Z",
+      "last_check": "2026-12-26T19:44:51Z",
       "last_failure": null,
       "last_ipv4": [
         "160.79.104.10"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-26T10:39:23Z",
+      "last_success": "2026-12-26T19:44:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -61404,6 +62835,6 @@
       "status": "alive"
     }
   },
-  "updated_at": "2026-12-26T10:39:23Z",
+  "updated_at": "2026-12-26T19:44:51Z",
   "version": 3
 }
