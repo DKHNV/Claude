@@ -159,8 +159,6 @@ support.claude.com
 support.claudeusercontent.com
 support.staging.claudeusercontent.com
 tai.anthropic.com
-test-1.api-staging.anthropic.com
-test-2.api-staging.anthropic.com
 tidewater.claude.ai
 tidewater.preview.claude.ai
 trust.anthropic.com
@@ -179,4 +177,3 @@ www.anthropic.com
 www.claude.ai
 www.claude.com
 www.claudeusercontent.com
-www.test-2.api-staging.anthropic.com
