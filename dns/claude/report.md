@@ -1,6 +1,6 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-28T01:43:35Z`
+Generated: `2026-12-28T12:32:01Z`
 
 ## DNS lifecycle
 
@@ -9,9 +9,9 @@ Generated: `2026-12-28T01:43:35Z`
 | Active | 179 |
 | Pending | 1 |
 | Suspect | 1 |
-| Quarantine | 25 |
+| Quarantine | 23 |
 | Excluded | 0 |
-| Expired | 41 |
+| Expired | 43 |
 
 ## HTTPS/TLS observation
 
@@ -40,16 +40,16 @@ Average stability: **96.9%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `api-backend-frontend.n.anthropic.com` | suspect | `2026-12-21T22:44:57Z` | 19 | TLS_ERROR | 34.107.201.223 | 51.3 | 39 |
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 394 | TIMEOUT | 3.139.1.246, 3.19.191.194, 3.21.132.180 | 0.0 | 39 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 71 | TLS_ERROR | 34.98.113.53 | 0.0 | 39 |
-| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 42 | TIMEOUT | 34.162.69.165 | 0.0 | 39 |
-| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 32 | TIMEOUT | 136.79.159.102 | 0.0 | 32 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 83 | TLS_ERROR | 136.68.147.187 | 0.0 | 39 |
+| `api-backend-frontend.n.anthropic.com` | suspect | `2026-12-21T22:44:57Z` | 20 | TLS_ERROR | 34.107.201.223 | 48.7 | 39 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 395 | TIMEOUT | 3.139.1.246, 3.19.191.194, 3.21.132.180 | 0.0 | 39 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 72 | TLS_ERROR | 34.98.113.53 | 0.0 | 39 |
+| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 43 | TIMEOUT | 34.162.69.165 | 0.0 | 39 |
+| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 33 | TIMEOUT | 136.79.159.102 | 0.0 | 33 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 84 | TLS_ERROR | 136.68.147.187 | 0.0 | 39 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-28T01:43:35Z`
+Discovery state updated: `2026-12-28T12:32:01Z`
 
 ## Notes
 
