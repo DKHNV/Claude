@@ -3,26 +3,26 @@
     "certspotter": {
       "anthropic.com": {
         "after": 19341538286,
-        "caught_up": true,
-        "last_poll": "2026-12-30T11:19:44Z"
+        "caught_up": false,
+        "last_poll": "2026-12-30T21:41:11Z"
       },
       "claude.ai": {
         "after": 19303237317,
         "caught_up": true,
-        "last_poll": "2026-12-30T11:19:44Z"
+        "last_poll": "2026-12-30T21:41:11Z"
       },
       "claude.com": {
         "after": 19312984622,
-        "caught_up": true,
-        "last_poll": "2026-12-30T11:19:44Z"
+        "caught_up": false,
+        "last_poll": "2026-12-30T21:41:11Z"
       },
       "claudeusercontent.com": {
         "after": 19101142770,
         "caught_up": true,
-        "last_poll": "2026-12-30T11:19:44Z"
+        "last_poll": "2026-12-30T21:41:11Z"
       }
     }
   },
-  "updated_at": "2026-12-30T11:19:44Z",
+  "updated_at": "2026-12-30T21:41:11Z",
   "version": 2
 }
