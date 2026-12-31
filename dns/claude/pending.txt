@@ -1,2 +1,1 @@
-sandbox.staging.api.anthropic.com
 staging.tunnel.anthropic.com
