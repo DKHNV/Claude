@@ -7,7 +7,6 @@ eu.api-canary.anthropic.com
 eu.api.anthropic.com
 p-a.api-staging.anthropic.com
 preview.claude.com
-prod-rudolph.he.anthropic.com
 stt-flux-multi-a100.titanium.api.anthropic.com
 stt-nova3.titanium.api.anthropic.com
 support-b.claude.com
@@ -19,4 +18,5 @@ t4.api-canary-2.anthropic.com
 test-1.api-staging.anthropic.com
 test-2.api-staging.anthropic.com
 test-3.api-staging.anthropic.com
+tunnel.anthropic.com
 www.test-2.api-staging.anthropic.com
