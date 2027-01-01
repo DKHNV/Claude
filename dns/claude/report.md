@@ -1,12 +1,12 @@
 # Claude DNS Maintenance Report
 
-Generated: `2027-01-01T02:12:36Z`
+Generated: `2027-01-01T11:53:04Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
-| Active | 179 |
+| Active | 180 |
 | Pending | 1 |
 | Suspect | 1 |
 | Quarantine | 22 |
@@ -17,7 +17,7 @@ Generated: `2027-01-01T02:12:36Z`
 
 | State | Hosts |
 |---|---:|
-| Alive | 173 |
+| Alive | 174 |
 | Unknown | 0 |
 | Suspect | 0 |
 | Dead | 6 |
@@ -26,7 +26,7 @@ Generated: `2027-01-01T02:12:36Z`
 
 The score is based on measured HTTPS/TLS checks within the configured calendar-day window. SKIPPED observations are excluded.
 
-Measured hosts: **179**
+Measured hosts: **180**
 Average stability: **96.8%**
 
 ## Current HTTPS/TLS failures
@@ -40,16 +40,16 @@ Average stability: **96.8%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `api-backend-frontend.n.anthropic.com` | dead | `2026-12-21T22:44:57Z` | 29 | TLS_ERROR | 34.107.201.223 | 29.3 | 41 |
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 404 | TIMEOUT | 3.13.188.62, 3.139.1.246, 3.19.191.194 | 0.0 | 41 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 81 | TLS_ERROR | 34.98.113.53 | 0.0 | 41 |
-| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 52 | TIMEOUT | 34.162.69.165 | 0.0 | 41 |
-| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 42 | TIMEOUT | 136.79.159.102 | 0.0 | 41 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 93 | TLS_ERROR | 136.68.147.187 | 0.0 | 41 |
+| `api-backend-frontend.n.anthropic.com` | dead | `2026-12-21T22:44:57Z` | 30 | TLS_ERROR | 34.107.201.223 | 26.8 | 41 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 405 | TIMEOUT | 3.13.188.62, 3.139.1.246, 3.19.191.194 | 0.0 | 41 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 82 | TLS_ERROR | 34.98.113.53 | 0.0 | 41 |
+| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 53 | TIMEOUT | 34.162.69.165 | 0.0 | 41 |
+| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 43 | TIMEOUT | 136.79.159.102 | 0.0 | 41 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 94 | TLS_ERROR | 136.68.147.187 | 0.0 | 41 |
 
 ## Discovery
 
-Discovery state updated: `2027-01-01T02:12:36Z`
+Discovery state updated: `2027-01-01T11:53:04Z`
 
 ## Notes
 
