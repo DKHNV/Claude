@@ -1,6 +1,6 @@
 # Claude DNS Maintenance Report
 
-Generated: `2026-12-31T21:34:39Z`
+Generated: `2027-01-01T02:12:36Z`
 
 ## DNS lifecycle
 
@@ -40,16 +40,16 @@ Average stability: **96.8%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `api-backend-frontend.n.anthropic.com` | dead | `2026-12-21T22:44:57Z` | 28 | TLS_ERROR | 34.107.201.223 | 31.7 | 41 |
-| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 403 | TIMEOUT | 3.13.188.62, 3.139.1.246, 3.19.191.194 | 0.0 | 41 |
-| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 80 | TLS_ERROR | 34.98.113.53 | 0.0 | 41 |
-| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 51 | TIMEOUT | 34.162.69.165 | 0.0 | 41 |
-| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 41 | TIMEOUT | 136.79.159.102 | 0.0 | 41 |
-| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 92 | TLS_ERROR | 136.68.147.187 | 0.0 | 41 |
+| `api-backend-frontend.n.anthropic.com` | dead | `2026-12-21T22:44:57Z` | 29 | TLS_ERROR | 34.107.201.223 | 29.3 | 41 |
+| `atlantis-sandbox.c.anthropic.com` | dead | `2026-08-20T17:28:27Z` | 404 | TIMEOUT | 3.13.188.62, 3.139.1.246, 3.19.191.194 | 0.0 | 41 |
+| `hooks.certification.anthropic.com` | dead | `2026-11-25T00:08:46Z` | 81 | TLS_ERROR | 34.98.113.53 | 0.0 | 41 |
+| `n-staging.claude.com` | dead | `2026-12-12T07:52:42Z` | 52 | TIMEOUT | 34.162.69.165 | 0.0 | 41 |
+| `n.claude.com` | dead | `2026-12-18T01:01:34Z` | 42 | TIMEOUT | 136.79.159.102 | 0.0 | 41 |
+| `operator.certification.anthropic.com` | dead | `2026-11-19T22:46:35Z` | 93 | TLS_ERROR | 136.68.147.187 | 0.0 | 41 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-31T21:34:39Z`
+Discovery state updated: `2027-01-01T02:12:36Z`
 
 ## Notes
 
