@@ -10,10 +10,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -56,10 +56,10 @@
       "ipv4": [
         "34.36.57.103"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -138,10 +138,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -184,10 +184,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -230,10 +230,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -276,10 +276,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -322,10 +322,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -368,10 +368,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -415,10 +415,10 @@
       "ipv4": [
         "34.107.201.223"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -459,12 +459,13 @@
       "first_seen": "2026-12-08T04:39:01Z",
       "hostname": "api-canary-2.anthropic.com",
       "ipv4": [
+        "153.61.224.16",
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -486,7 +487,7 @@
         "9.9.9.9": {
           "canonical_name": "api-canary-2.anthropic.com",
           "ipv4": [
-            "160.79.104.10"
+            "153.61.224.16"
           ],
           "status": "OK"
         }
@@ -505,13 +506,14 @@
       "first_seen": "2026-12-07T14:16:21Z",
       "hostname": "api-canary.anthropic.com",
       "ipv4": [
-        "160.79.104.10"
+        "160.79.104.10",
+        "160.79.104.11"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-12-07T14:16:21Z",
       "last_negative": "2026-12-07T14:16:21Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -526,7 +528,7 @@
         "8.8.8.8": {
           "canonical_name": "api-canary.anthropic.com",
           "ipv4": [
-            "160.79.104.10"
+            "160.79.104.11"
           ],
           "status": "OK"
         },
@@ -554,10 +556,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -636,10 +638,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -682,10 +684,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -765,10 +767,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -811,10 +813,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -849,18 +851,18 @@
     },
     "asset-proxy-worker.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 49,
+      "consecutive_negative_checks": 50,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-10T18:57:58Z",
       "hostname": "asset-proxy-worker.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-14T09:42:26Z",
-      "negative_observations": 49,
+      "negative_observations": 50,
       "negative_since": "2026-12-15T07:06:27Z",
       "quarantined_at": "2026-12-22T10:50:42Z",
       "resolver_results": {
@@ -885,18 +887,18 @@
     },
     "assets-proxy-b.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 52,
+      "consecutive_negative_checks": 53,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-13T01:36:27Z",
       "hostname": "assets-proxy-b.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 52,
+      "negative_observations": 53,
       "negative_since": "2026-12-13T01:36:27Z",
       "quarantined_at": "2026-12-20T09:45:58Z",
       "resolver_results": {
@@ -929,10 +931,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -975,10 +977,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1021,10 +1023,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1067,10 +1069,10 @@
       "ipv4": [
         "34.120.108.227"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1113,10 +1115,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1158,13 +1160,13 @@
       "hostname": "atlantis-sandbox.c.anthropic.com",
       "ipv4": [
         "3.13.188.62",
-        "3.19.191.194",
-        "3.139.1.246"
+        "3.139.1.246",
+        "3.140.171.72"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1173,8 +1175,8 @@
           "canonical_name": "atlantis-sandbox.c.anthropic.com",
           "ipv4": [
             "3.13.188.62",
-            "3.19.191.194",
-            "3.139.1.246"
+            "3.139.1.246",
+            "3.140.171.72"
           ],
           "status": "OK"
         },
@@ -1182,8 +1184,8 @@
           "canonical_name": "atlantis-sandbox.c.anthropic.com",
           "ipv4": [
             "3.13.188.62",
-            "3.19.191.194",
-            "3.139.1.246"
+            "3.139.1.246",
+            "3.140.171.72"
           ],
           "status": "OK"
         },
@@ -1191,8 +1193,8 @@
           "canonical_name": "atlantis-sandbox.c.anthropic.com",
           "ipv4": [
             "3.13.188.62",
-            "3.19.191.194",
-            "3.139.1.246"
+            "3.139.1.246",
+            "3.140.171.72"
           ],
           "status": "OK"
         }
@@ -1205,18 +1207,18 @@
     },
     "atlantis-staging.c.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 68,
+      "consecutive_negative_checks": 69,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "atlantis-staging.c.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-02T07:18:09Z",
-      "negative_observations": 68,
+      "negative_observations": 69,
       "negative_since": "2026-12-03T12:04:32Z",
       "quarantined_at": "2026-12-10T18:57:58Z",
       "resolver_results": {
@@ -1241,18 +1243,18 @@
     },
     "atlantis.c.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 68,
+      "consecutive_negative_checks": 69,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "atlantis.c.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-02T07:18:09Z",
-      "negative_observations": 68,
+      "negative_observations": 69,
       "negative_since": "2026-12-03T12:04:32Z",
       "quarantined_at": "2026-12-10T18:57:58Z",
       "resolver_results": {
@@ -1313,18 +1315,18 @@
     },
     "auth-admin.fedramp.claude.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 53,
+      "consecutive_negative_checks": 54,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-09-21T23:40:33Z",
       "hostname": "auth-admin.fedramp.claude.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-11T11:10:51Z",
-      "negative_observations": 53,
+      "negative_observations": 54,
       "negative_since": "2026-12-12T07:52:42Z",
       "quarantined_at": "2026-12-19T09:40:11Z",
       "resolver_results": {
@@ -1357,10 +1359,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1403,10 +1405,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1450,10 +1452,10 @@
         "104.18.35.156",
         "172.64.152.100"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1499,10 +1501,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1545,10 +1547,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1591,10 +1593,10 @@
       "ipv4": [
         "34.160.201.41"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1637,10 +1639,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1683,10 +1685,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1729,10 +1731,10 @@
       "ipv4": [
         "34.160.44.179"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1775,10 +1777,10 @@
       "ipv4": [
         "34.160.10.191"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1821,10 +1823,10 @@
       "ipv4": [
         "136.81.7.57"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1867,10 +1869,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1914,10 +1916,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1960,10 +1962,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2007,10 +2009,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2053,10 +2055,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2099,10 +2101,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2146,10 +2148,10 @@
         "199.60.103.2",
         "199.60.103.254"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2195,10 +2197,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2241,10 +2243,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2323,10 +2325,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2369,10 +2371,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2415,10 +2417,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2461,10 +2463,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2507,10 +2509,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2589,10 +2591,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2635,11 +2637,11 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-12-22T10:50:42Z",
       "last_negative": "2026-12-22T10:50:42Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2682,11 +2684,11 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-12-18T10:05:30Z",
       "last_negative": "2026-12-18T10:05:30Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2729,10 +2731,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2775,10 +2777,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2821,10 +2823,10 @@
       "ipv4": [
         "35.190.46.17"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2868,10 +2870,10 @@
       "ipv4": [
         "35.190.46.17"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2914,10 +2916,10 @@
       "ipv4": [
         "35.190.119.221"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -2960,10 +2962,10 @@
       "ipv4": [
         "35.190.119.221"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3006,10 +3008,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3052,10 +3054,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3098,10 +3100,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3144,10 +3146,10 @@
       "ipv4": [
         "34.111.105.183"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3190,10 +3192,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3236,10 +3238,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3280,12 +3282,13 @@
       "first_seen": "2026-11-19T22:46:35Z",
       "hostname": "email.gh-mail.anthropic.com",
       "ipv4": [
-        "34.102.239.211"
+        "34.102.239.211",
+        "34.110.180.34"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3307,7 +3310,7 @@
         "9.9.9.9": {
           "canonical_name": "mailgun.org",
           "ipv4": [
-            "34.102.239.211"
+            "34.110.180.34"
           ],
           "status": "OK"
         }
@@ -3326,12 +3329,13 @@
       "first_seen": "2026-12-19T09:40:11Z",
       "hostname": "email.research.anthropic.com",
       "ipv4": [
-        "34.102.239.211"
+        "34.102.239.211",
+        "34.110.180.34"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3346,14 +3350,14 @@
         "8.8.8.8": {
           "canonical_name": "mailgun.org",
           "ipv4": [
-            "34.102.239.211"
+            "34.110.180.34"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "mailgun.org",
           "ipv4": [
-            "34.102.239.211"
+            "34.110.180.34"
           ],
           "status": "OK"
         }
@@ -3366,18 +3370,18 @@
     },
     "eu.api-canary.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 58,
+      "consecutive_negative_checks": 59,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-08T21:35:41Z",
       "hostname": "eu.api-canary.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 58,
+      "negative_observations": 59,
       "negative_since": "2026-12-08T21:35:41Z",
       "quarantined_at": "2026-12-16T04:33:10Z",
       "resolver_results": {
@@ -3413,11 +3417,11 @@
         "141.101.90.98",
         "141.101.90.99"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-10-07T00:11:18Z",
       "last_negative": "2026-10-07T00:11:18Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3472,11 +3476,11 @@
         "141.101.90.98",
         "141.101.90.99"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-11-04T11:36:45Z",
       "last_negative": "2026-11-04T11:36:45Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3520,18 +3524,18 @@
     },
     "eu.api.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 53,
+      "consecutive_negative_checks": 54,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-10-13T20:22:58Z",
       "hostname": "eu.api.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 53,
+      "negative_observations": 54,
       "negative_since": "2026-12-12T07:52:42Z",
       "quarantined_at": "2026-12-19T09:40:11Z",
       "resolver_results": {
@@ -3567,11 +3571,11 @@
         "141.101.90.98",
         "141.101.90.99"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-11-05T11:36:26Z",
       "last_negative": "2026-11-05T11:36:26Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3626,11 +3630,11 @@
         "141.101.90.98",
         "141.101.90.99"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-11-10T21:26:27Z",
       "last_negative": "2026-11-10T21:26:27Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3718,10 +3722,10 @@
       "ipv4": [
         "34.95.86.89"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3764,10 +3768,10 @@
       "ipv4": [
         "35.244.250.246"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3810,10 +3814,10 @@
       "ipv4": [
         "136.69.68.222"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3856,10 +3860,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3902,10 +3906,10 @@
       "ipv4": [
         "34.160.232.196"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3948,10 +3952,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -3994,10 +3998,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4040,10 +4044,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4086,10 +4090,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4132,10 +4136,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4178,10 +4182,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4224,10 +4228,10 @@
       "ipv4": [
         "34.149.2.31"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4270,10 +4274,10 @@
       "ipv4": [
         "34.98.113.53"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4316,10 +4320,10 @@
       "ipv4": [
         "34.111.225.245"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4362,10 +4366,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4408,10 +4412,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4454,10 +4458,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4500,11 +4504,11 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-11-23T13:42:43Z",
       "last_negative": "2026-11-23T13:42:43Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4547,10 +4551,10 @@
       "ipv4": [
         "8.232.130.178"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4593,10 +4597,10 @@
       "ipv4": [
         "8.232.130.178"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4639,10 +4643,10 @@
       "ipv4": [
         "34.110.231.149"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4685,10 +4689,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4731,10 +4735,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4777,10 +4781,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4824,10 +4828,10 @@
         "162.159.129.11",
         "162.159.130.11"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4873,10 +4877,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4919,10 +4923,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -4965,10 +4969,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5011,10 +5015,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5057,10 +5061,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5103,10 +5107,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5149,10 +5153,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5195,10 +5199,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5241,10 +5245,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5287,10 +5291,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5333,10 +5337,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5379,10 +5383,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5426,10 +5430,10 @@
       "ipv4": [
         "136.81.133.27"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5472,10 +5476,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5520,10 +5524,10 @@
         "35.239.79.203",
         "136.113.71.169"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5572,10 +5576,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5616,14 +5620,14 @@
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "microsoft365.mcp.claude.com",
       "ipv4": [
-        "142.250.26.121",
-        "172.253.156.121",
-        "192.179.22.121"
+        "64.233.180.121",
+        "142.251.179.121",
+        "172.253.62.121"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5631,21 +5635,21 @@
         "1.1.1.1": {
           "canonical_name": "ghs.googlehosted.com",
           "ipv4": [
-            "172.253.156.121"
+            "142.251.179.121"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "ghs.googlehosted.com",
           "ipv4": [
-            "192.179.22.121"
+            "172.253.62.121"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "ghs.googlehosted.com",
           "ipv4": [
-            "142.250.26.121"
+            "64.233.180.121"
           ],
           "status": "OK"
         }
@@ -5666,10 +5670,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5712,10 +5716,10 @@
       "ipv4": [
         "34.149.146.142"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5758,10 +5762,10 @@
       "ipv4": [
         "8.233.48.185"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5804,10 +5808,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5850,10 +5854,10 @@
       "ipv4": [
         "34.162.69.165"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5896,10 +5900,10 @@
       "ipv4": [
         "136.79.159.102"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -5978,10 +5982,10 @@
       "ipv4": [
         "136.82.91.96"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6024,10 +6028,10 @@
       "ipv4": [
         "136.68.147.187"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6070,10 +6074,10 @@
       "ipv4": [
         "35.241.17.35"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6108,18 +6112,18 @@
     },
     "p-a.api-staging.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 70,
+      "consecutive_negative_checks": 71,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-01T06:10:23Z",
       "hostname": "p-a.api-staging.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 70,
+      "negative_observations": 71,
       "negative_since": "2026-12-01T06:10:23Z",
       "quarantined_at": "2026-12-08T21:35:41Z",
       "resolver_results": {
@@ -6152,10 +6156,10 @@
       "ipv4": [
         "136.68.81.127"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6198,11 +6202,11 @@
       "ipv4": [
         "35.190.77.109"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-11-11T01:29:23Z",
       "last_negative": "2026-11-11T01:29:23Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6245,11 +6249,11 @@
       "ipv4": [
         "153.61.224.16"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_failure": "2026-11-24T02:36:21Z",
       "last_negative": "2026-11-24T02:36:21Z",
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6292,10 +6296,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6338,10 +6342,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6385,10 +6389,10 @@
         "104.18.35.233",
         "172.64.152.23"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6435,10 +6439,10 @@
         "104.20.25.123",
         "172.66.167.209"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6485,10 +6489,10 @@
         "104.20.25.123",
         "172.66.167.209"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6535,10 +6539,10 @@
         "104.21.43.175",
         "172.67.182.163"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6584,10 +6588,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6630,10 +6634,10 @@
       "ipv4": [
         "34.50.145.103"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6677,10 +6681,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6723,10 +6727,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6769,10 +6773,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6815,10 +6819,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6862,10 +6866,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6908,10 +6912,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -6946,18 +6950,18 @@
     },
     "preview.claude.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 56,
+      "consecutive_negative_checks": 57,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "preview.claude.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-09T06:12:19Z",
-      "negative_observations": 56,
+      "negative_observations": 57,
       "negative_since": "2026-12-10T00:23:10Z",
       "quarantined_at": "2026-12-17T01:56:15Z",
       "resolver_results": {
@@ -6990,10 +6994,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7036,10 +7040,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7118,10 +7122,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7164,10 +7168,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7210,10 +7214,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7256,10 +7260,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7302,10 +7306,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7348,10 +7352,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7394,10 +7398,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7441,10 +7445,10 @@
         "199.60.103.2",
         "199.60.103.254"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7490,10 +7494,10 @@
       "ipv4": [
         "34.54.194.141"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7536,10 +7540,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7676,18 +7680,18 @@
     },
     "sandbox.staging.api.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 12,
+      "consecutive_negative_checks": 13,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "sandbox.staging.api.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-08-20T17:28:27Z",
-      "negative_observations": 12,
+      "negative_observations": 13,
       "negative_since": "2026-12-28T01:43:35Z",
       "quarantined_at": null,
       "resolver_results": {
@@ -7735,10 +7739,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7853,10 +7857,10 @@
       "ipv4": [
         "136.68.118.212"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7899,10 +7903,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -7945,10 +7949,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8027,10 +8031,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8073,10 +8077,10 @@
       "ipv4": [
         "34.111.26.53"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8111,18 +8115,18 @@
     },
     "staging.tunnel.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 7,
+      "consecutive_negative_checks": 8,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "staging.tunnel.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 7,
+      "negative_observations": 8,
       "negative_since": "2026-12-30T11:19:44Z",
       "quarantined_at": null,
       "resolver_results": {
@@ -8155,10 +8159,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8199,15 +8203,15 @@
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "status.claude.com",
       "ipv4": [
-        "52.222.205.14",
-        "52.222.205.27",
-        "52.222.205.37",
-        "52.222.205.99"
+        "3.171.61.27",
+        "3.171.61.83",
+        "3.171.61.103",
+        "3.171.61.114"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8215,30 +8219,30 @@
         "1.1.1.1": {
           "canonical_name": "tymt9n04zgry.stspg-customer.com",
           "ipv4": [
-            "52.222.205.14",
-            "52.222.205.27",
-            "52.222.205.37",
-            "52.222.205.99"
+            "3.171.61.27",
+            "3.171.61.83",
+            "3.171.61.103",
+            "3.171.61.114"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "tymt9n04zgry.stspg-customer.com",
           "ipv4": [
-            "52.222.205.14",
-            "52.222.205.27",
-            "52.222.205.37",
-            "52.222.205.99"
+            "3.171.61.27",
+            "3.171.61.83",
+            "3.171.61.103",
+            "3.171.61.114"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "tymt9n04zgry.stspg-customer.com",
           "ipv4": [
-            "52.222.205.14",
-            "52.222.205.27",
-            "52.222.205.37",
-            "52.222.205.99"
+            "3.171.61.27",
+            "3.171.61.83",
+            "3.171.61.103",
+            "3.171.61.114"
           ],
           "status": "OK"
         }
@@ -8259,10 +8263,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -8405,18 +8409,18 @@
     },
     "stt-flux-multi-a100.titanium.api.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 70,
+      "consecutive_negative_checks": 71,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "stt-flux-multi-a100.titanium.api.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-08-20T17:28:27Z",
-      "negative_observations": 70,
+      "negative_observations": 71,
       "negative_since": "2026-12-01T06:10:23Z",
       "quarantined_at": "2026-12-08T21:35:41Z",
       "resolver_results": {
@@ -9341,18 +9345,18 @@
     },
     "stt-nova3.titanium.api.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 79,
+      "consecutive_negative_checks": 80,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "stt-nova3.titanium.api.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-08-20T17:28:27Z",
-      "negative_observations": 79,
+      "negative_observations": 80,
       "negative_since": "2026-11-26T13:13:19Z",
       "quarantined_at": "2026-12-04T08:46:48Z",
       "resolver_results": {
@@ -9449,18 +9453,18 @@
     },
     "support-b.claude.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 41,
+      "consecutive_negative_checks": 42,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-18T20:07:29Z",
       "hostname": "support-b.claude.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 41,
+      "negative_observations": 42,
       "negative_since": "2026-12-18T20:07:29Z",
       "quarantined_at": "2026-12-25T20:55:10Z",
       "resolver_results": {
@@ -9493,10 +9497,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9539,10 +9543,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9585,10 +9589,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9631,10 +9635,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9669,18 +9673,18 @@
     },
     "t0.api-canary-2.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 58,
+      "consecutive_negative_checks": 59,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-08T21:35:41Z",
       "hostname": "t0.api-canary-2.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 58,
+      "negative_observations": 59,
       "negative_since": "2026-12-08T21:35:41Z",
       "quarantined_at": "2026-12-16T04:33:10Z",
       "resolver_results": {
@@ -9705,18 +9709,18 @@
     },
     "t1.api-canary-2.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 56,
+      "consecutive_negative_checks": 57,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-10T00:23:10Z",
       "hostname": "t1.api-canary-2.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 56,
+      "negative_observations": 57,
       "negative_since": "2026-12-10T00:23:10Z",
       "quarantined_at": "2026-12-17T01:56:15Z",
       "resolver_results": {
@@ -9741,18 +9745,18 @@
     },
     "t2.api-canary-2.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 56,
+      "consecutive_negative_checks": 57,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-10T00:23:10Z",
       "hostname": "t2.api-canary-2.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 56,
+      "negative_observations": 57,
       "negative_since": "2026-12-10T00:23:10Z",
       "quarantined_at": "2026-12-17T01:56:15Z",
       "resolver_results": {
@@ -9777,18 +9781,18 @@
     },
     "t3.api-canary-2.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 56,
+      "consecutive_negative_checks": 57,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-10T00:23:10Z",
       "hostname": "t3.api-canary-2.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 56,
+      "negative_observations": 57,
       "negative_since": "2026-12-10T00:23:10Z",
       "quarantined_at": "2026-12-17T01:56:15Z",
       "resolver_results": {
@@ -9813,18 +9817,18 @@
     },
     "t4.api-canary-2.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 56,
+      "consecutive_negative_checks": 57,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-12-10T00:23:10Z",
       "hostname": "t4.api-canary-2.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 56,
+      "negative_observations": 57,
       "negative_since": "2026-12-10T00:23:10Z",
       "quarantined_at": "2026-12-17T01:56:15Z",
       "resolver_results": {
@@ -9857,10 +9861,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -9895,18 +9899,18 @@
     },
     "test-1.api-staging.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 39,
+      "consecutive_negative_checks": 40,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-07T14:16:21Z",
       "hostname": "test-1.api-staging.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-19T00:54:51Z",
-      "negative_observations": 39,
+      "negative_observations": 40,
       "negative_since": "2026-12-19T09:40:11Z",
       "quarantined_at": "2026-12-26T10:39:23Z",
       "resolver_results": {
@@ -9931,18 +9935,18 @@
     },
     "test-2.api-staging.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 39,
+      "consecutive_negative_checks": 40,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-07T14:16:21Z",
       "hostname": "test-2.api-staging.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-19T00:54:51Z",
-      "negative_observations": 39,
+      "negative_observations": 40,
       "negative_since": "2026-12-19T09:40:11Z",
       "quarantined_at": "2026-12-26T10:39:23Z",
       "resolver_results": {
@@ -9967,18 +9971,18 @@
     },
     "test-3.api-staging.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 40,
+      "consecutive_negative_checks": 41,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-07T14:16:21Z",
       "hostname": "test-3.api-staging.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-18T20:07:29Z",
-      "negative_observations": 40,
+      "negative_observations": 41,
       "negative_since": "2026-12-19T00:54:51Z",
       "quarantined_at": "2026-12-19T00:54:51Z",
       "resolver_results": {
@@ -10011,10 +10015,10 @@
       "ipv4": [
         "136.69.73.82"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10057,10 +10061,10 @@
       "ipv4": [
         "136.69.73.82"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10104,10 +10108,10 @@
         "104.18.26.175",
         "104.18.27.175"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10145,18 +10149,18 @@
     },
     "tunnel.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 23,
+      "consecutive_negative_checks": 24,
       "ever_validated": false,
       "expired_at": null,
       "first_seen": "2026-08-20T17:28:27Z",
       "hostname": "tunnel.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": null,
-      "negative_observations": 23,
+      "negative_observations": 24,
       "negative_since": "2026-12-24T10:57:34Z",
       "quarantined_at": "2026-12-31T11:39:10Z",
       "resolver_results": {
@@ -10189,10 +10193,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10235,10 +10239,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10281,10 +10285,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10328,10 +10332,10 @@
         "104.18.33.123",
         "172.64.154.133"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10377,10 +10381,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10423,10 +10427,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10469,10 +10473,10 @@
       "ipv4": [
         "198.202.211.1"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10515,10 +10519,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10561,10 +10565,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10607,10 +10611,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10653,10 +10657,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10699,10 +10703,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10745,10 +10749,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10791,10 +10795,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10837,10 +10841,10 @@
       "ipv4": [
         "160.79.104.10"
       ],
-      "last_check": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2027-01-01T11:53:04Z",
+      "last_success": "2027-01-01T21:50:42Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -10875,18 +10879,18 @@
     },
     "www.test-2.api-staging.anthropic.com": {
       "canonical_name": null,
-      "consecutive_negative_checks": 39,
+      "consecutive_negative_checks": 40,
       "ever_validated": true,
       "expired_at": null,
       "first_seen": "2026-12-07T14:16:21Z",
       "hostname": "www.test-2.api-staging.anthropic.com",
       "ipv4": [],
-      "last_check": "2027-01-01T11:53:04Z",
-      "last_failure": "2027-01-01T11:53:04Z",
-      "last_negative": "2027-01-01T11:53:04Z",
+      "last_check": "2027-01-01T21:50:42Z",
+      "last_failure": "2027-01-01T21:50:42Z",
+      "last_negative": "2027-01-01T21:50:42Z",
       "last_result": "NEGATIVE",
       "last_success": "2026-12-19T00:54:51Z",
-      "negative_observations": 39,
+      "negative_observations": 40,
       "negative_since": "2026-12-19T09:40:11Z",
       "quarantined_at": "2026-12-26T10:39:23Z",
       "resolver_results": {
@@ -10910,6 +10914,6 @@
       "status": "quarantine"
     }
   },
-  "updated_at": "2027-01-01T11:53:04Z",
+  "updated_at": "2027-01-01T21:50:42Z",
   "version": 2
 }
